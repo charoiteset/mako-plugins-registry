@@ -145,6 +145,14 @@
       "key": "ed25519:CC7KsAV1dbTl7gUB0rfO9Tf4jHPgqggnMQYkd6qdlcs",
       "versions": [
         {
+          "version": "1.7.0",
+          "api": 2,
+          "url": "https://github.com/charoiteset/mako-plugin-dictation/releases/download/v1.7.0/dictation-1.7.0.makoplugin",
+          "sha256": "ce2b10df872281c52e9c86a1b9796fe8c42052a0d5883f1467619b12c8e92d99",
+          "size": 778654,
+          "permissions": []
+        },
+        {
           "version": "1.6.2",
           "api": 2,
           "url": "https://github.com/charoiteset/mako-plugin-dictation/releases/download/v1.6.2/dictation-1.6.2.makoplugin",
